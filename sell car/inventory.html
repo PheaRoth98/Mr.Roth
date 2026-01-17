@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Inventory - AutoMaster</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-car"></i>
+                <span>AutoMaster</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="inventory.html" class="active"><i class="fas fa-car-side"></i> Inventory</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="inventory-header">
+        <h1>Car Inventory</h1>
+        <p>Browse our extensive collection of quality vehicles</p>
+    </header>
+
+    <section class="filter-section">
+        <div class="filter-grid">
+            <div class="filter-group">
+                <label for="brand">Brand</label>
+                <select id="brand">
+                    <option value="">All Brands</option>
+                    <option value="toyota">Toyota</option>
+                    <option value="honda">Honda</option>
+                    <option value="ford">Ford</option>
+                    <option value="bmw">BMW</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="price">Max Price</label>
+                <select id="price">
+                    <option value="">Any Price</option>
+                    <option value="20000">$20,000</option>
+                    <option value="30000">$30,000</option>
+                    <option value="40000">$40,000</option>
+                    <option value="50000">$50,000</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="type">Vehicle Type</label>
+                <select id="type">
+                    <option value="">All Types</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="truck">Truck</option>
+                    <option value="van">Van</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="transmission">Transmission</label>
+                <select id="transmission">
+                    <option value="">All</option>
+                    <option value="automatic">Automatic</option>
+                    <option value="manual">Manual</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-cars">
+        <div class="car-grid">
+            <!-- Car 1 -->
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     alt="Toyota Camry" class="car-image">
+                <div class="car-info">
+                    <h3 class="car-title">Toyota Camry 2023</h3>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> Automatic</span>
+                        <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 15,000 km</span>
+                    </div>
+                    <div class="car-price">$25,999</div>
+                    <a href="car-detail.html" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+
+            <!-- Car 2 -->
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.
+3&auto=format&fit=crop&w=600&q=80" 
+                     alt="Honda CR-V" class="car-image">
+                <div class="car-info">
+                    <h3 class="car-title">Honda CR-V 2023</h3>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> Automatic</span>
+                        <span><i class="fas fa-gas-pump"></i> Hybrid</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 8,500 km</span>
+                    </div>
+                    <div class="car-price">$32,500</div>
+                    <a href="car-detail.html" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+
+            <!-- Car 3 -->
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1555212697-194d092e3b8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     alt="Ford Ranger" class="car-image">
+                <div class="car-info">
+                    <h3 class="car-title">Ford Ranger 2023</h3>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> Automatic</span>
+                        <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 12,000 km</span>
+                    </div>
+                    <div class="car-price">$38,750</div>
+                    <a href="car-detail.html" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+
+            <!-- Car 4 -->
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                     alt="BMW X5" class="car-image">
+                <div class="car-info">
+                    <h3 class="car-title">BMW X5 2022</h3>
+                    <div class="car-specs">
+                        <span><i class="fas fa-cog"></i> Automatic</span>
+                        <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                        <span><i class="fas fa-tachometer-alt"></i> 25,000 km</span>
+                    </div>
+                    <div class="car-price">$62,000</div>
+                    <a href="car-detail.html" class="btn btn-primary">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>AutoMaster</h3>
+                <p>Your trusted partner for quality vehicles since 2010</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Street, Phnom Penh</p>
+                <p><i class="fas fa-phone"></i> 012 345 678</p>
+                <p><i class="fas fa-envelope"></i> info@automaster.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Business Hours</h3>
+                <p>Monday - Friday: 8AM - 6PM</p>
+                <p>Saturday: 9AM - 5PM</p>
+                <p>Sunday: 10AM - 4PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AutoMaster. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
